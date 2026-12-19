@@ -1,194 +1,2022 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Softwares by Anup Jana</title>
-    <link rel="icon" type="image/png" href="logo2.png">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <meta name="author" content="Anup Kumar Jana">
+    <meta name="description" content="Academic and research portfolio of Anup Kumar Jana, Research Scholar in Mechanical Engineering at IIT (ISM) Dhanbad.">
+    <meta name="keywords" content="Anup Kumar Jana, Anup Jana, IIT Dhanbad, Additive Manufacturing, Mechanical Engineering, Polymer Composites, Research, Manufacturing, Machine Learning">
+    <meta name="theme-color" content="#142d49">
+
+    <title>Academic Portfolio | Anup Kumar Jana</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="https://anupjana777.github.io/softwares/logo2.png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Custom CSS -->
     <link rel="stylesheet" href="style.css">
+
+    <!-- Custom JavaScript -->
+    <script src="script.js" defer></script>
 </head>
+
 <body>
 
-    <header>
-        <div class="header-container">
-            <div class="logo-title">
-                <img src="logo2.png" alt="Anup Jana Logo" class="site-logo">
-                <h1>Softwares by Anup Jana</h1>
-            </div>
-            
-            <nav>
-                <ul class="nav-links">
-                    <li><a href="index.html" class="active">Softwares</a></li>
-                    <li><a href="how_to_use.html">How to use</a></li>
-                    <li><a href="community.html">Community</a></li>
-                </ul>
-            </nav>
+<a class="skip" href="#main">Skip to content</a>
+
+
+<!-- ==============================================
+                  HEADER & NAVIGATION
+=============================================== -->
+
+<header class="site-header">
+
+    <div class="header-inner">
+
+        <a class="brand" href="#home">
+
+            <img src="https://anupjana777.github.io/softwares/logo2.png"
+                 alt="Anup Jana Logo"
+                 width="44"
+                 height="44">
+
+            <span>
+                Anup Kumar Jana
+                <small>Research · Engineering</small>
+            </span>
+
+        </a>
+
+        <button id="menu"
+                class="menu-toggle"
+                type="button"
+                aria-controls="navigation"
+                aria-expanded="false">
+
+            Menu <span aria-hidden="true">☰</span>
+
+        </button>
+
+        <nav id="navigation" aria-label="Main navigation">
+
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#education">Education</a>
+            <a href="#experience">Experience</a>
+            <a href="#work">Activities</a>
+            <a href="#research">Research</a>
+            <a href="#software">Tools</a>
+            <a href="publications.html">Publications</a>
+            <a href="#contact">Contact</a>
+
+        </nav>
+
+    </div>
+
+</header>
+
+
+<main id="main" class="wrap">
+
+
+<!-- ==============================================
+                      HOME SECTION
+=============================================== -->
+
+<section class="hero" id="home">
+
+    <div class="hero-copy">
+
+        <p class="eyebrow">
+            ACADEMIC &amp; RESEARCH PORTFOLIO
+        </p>
+
+        <h1>Anup Kumar Jana</h1>
+
+        <p class="hero-role">
+            Research Scholar · Mechanical Engineering
+        </p>
+
+        <p class="hero-affiliation">
+            Indian Institute of Technology (ISM) Dhanbad
+        </p>
+
+        <p class="hero-description">
+            Additive manufacturing, multifunctional polymer composites,
+            advanced machining and data-driven engineering.
+        </p>
+
+        <div class="actions">
+
+            <a class="button primary"
+               href="publications.html">
+                Explore Publications
+            </a>
+
+            <a class="button secondary"
+               href="https://anupjana777.github.io/CV/"
+               target="_blank"
+               rel="noopener noreferrer">
+                View CV ↗
+            </a>
+
         </div>
-    </header>
 
-    <main>
-        <section class="content-box profile-section">
-            <p style="font-size: 1.2rem; text-align: center; font-weight: 600; margin-top: 0;">Welcome to the Software section developed by Anup Jana.</p>
-            
-            <h2>Resource Person</h2>
-            <div class="profile-name">Anup Kumar Jana</div>
-            <div class="profile-degrees">M.Tech (NIT Warangal), PhD (IIT Dhanbad)</div>
-            
-            <div class="specializations">
-                <strong>Specialized in:</strong><br>
-                Manufacturing, Additive Manufacturing, Optimization, Machine Learning, Non-Conventional Machining, Mechanical, Viscoelastic, EM Characterization.
-            </div>
-        </section>
+        <div class="socials">
 
-        <section class="content-box">
-            <h2>Available Software Solutions</h2>
-            
-            <div class="tab-container">
-                <div class="tab-buttons">
-                    <button class="tab-btn active" onclick="openTab(event, 'tab-opt')">Optimization / MCDM</button>
-                    <button class="tab-btn" onclick="openTab(event, 'tab-em')">Electromagnetic & VNA</button>
-                    <button class="tab-btn" onclick="openTab(event, 'tab-doe')">DOE Tools</button>
-                    <button class="tab-btn" onclick="openTab(event, 'tab-am')">Additive Manufacturing</button>
-                </div>
+            <a href="https://www.linkedin.com/in/anup-kumar-jana-8856ab6a/"
+               target="_blank"
+               rel="noopener noreferrer">
+                LinkedIn
+            </a>
 
-                <div id="tab-opt" class="tab-content active">
-                    <div class="software-list">
-                        <div class="software-card">
-                            <span class="software-title">1. Genetic Algorithm (GA)</span>
-                            <a href="#" class="btn">Access</a>
-                        </div>
-                        <div class="software-card">
-                            <span class="software-title">2. NSGA II</span>
-                            <a href="#" class="btn">Access</a>
-                        </div>
-                        <div class="software-card">
-                            <span class="software-title">3. Ant Colony Optimization</span>
-                            <a href="#" class="btn">Access</a>
-                        </div>
-                        <div class="software-card">
-                            <span class="software-title">4. Particle Swarm Optimization</span>
-                            <a href="#" class="btn">Access</a>
-                        </div>
-                        <div class="software-card">
-                            <span class="software-title">5. MCDM Suite (GRA, VIKOR, TOPSIS, MOORA)</span>
-                            <a href="#" class="btn">Access</a>
-                        </div>
-                    </div>
-                </div>
+            <a href="https://scholar.google.co.in/citations?hl=en&amp;user=iKEWjHwAAAAJ"
+               target="_blank"
+               rel="noopener noreferrer">
+                Google Scholar
+            </a>
 
-                <div id="tab-em" class="tab-content">
-                    <div class="software-list">
-                        <div class="software-card">
-                            <span class="software-title">1. Permittivity & Permeability Calculator</span>
-                            <a href="#" class="btn">Access</a>
-                        </div>
-                        <div class="software-card">
-                            <span class="software-title">2. VNA Data Analyzer (5-75 GHz)</span>
-                            <a href="https://drive.google.com/file/d/1kn5m2RfvC5_IDL_7qTsJZOH0_reWV1Xl/view?usp=sharing" class="btn">Access</a>
-                        </div>
-                        <div class="software-card">
-                            <span class="software-title">3. Reflection & Absorption Coefficient Estimator</span>
-                            <a href="#" class="btn">Access</a>
-                        </div>
-                        <div class="software-card">
-                            <span class="software-title">4. Dielectric Loss Tangent (Tan Delta) Plotter</span>
-                            <a href="#" class="btn">Access</a>
-                        </div>
-                    </div>
-                </div>
+            <a href="https://www.scopus.com/authid/detail.uri?authorId=58629597000"
+               target="_blank"
+               rel="noopener noreferrer">
+                Scopus
+            </a>
 
-                <div id="tab-doe" class="tab-content">
-                    <div class="software-list">
-                        <div class="software-card">
-                            <span class="software-title">1. Taguchi's Orthogonal Array (OA)</span>
-                            <a href="#" class="btn">Access</a>
-                        </div>
-                        <div class="software-card">
-                            <span class="software-title">2. Response Surface Methodology (RSM)</span>
-                            <a href="#" class="btn">Access</a>
-                        </div>
-                    </div>
-                </div>
+            <a href="https://github.com/anupjana777"
+               target="_blank"
+               rel="noopener noreferrer">
+                GitHub
+            </a>
 
-                <div id="tab-am" class="tab-content">
-                    <div class="software-list">
-                        <div class="software-card">
-                            <span class="software-title">1. Jacobs Working Curve Generator</span>
-                            <a href="https://drive.google.com/file/d/1YAuJ_bWAW0EsGP8wYt7jIJ0jwtOY44c2/view?usp=sharing" class="btn">Access</a>
-                        </div>
-                        <div class="software-card">
-                            <span class="software-title">2. VPP Exposure Parameter Optimizer</span>
-                            <a href="#" class="btn">Access</a>
-                        </div>
-                        <div class="software-card">
-                            <span class="software-title">3. Multi-Material Composite Interleaf Designer</span>
-                            <a href="#" class="btn">Access</a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
+            <a href="https://x.com/anupjana777"
+               target="_blank"
+               rel="noopener noreferrer">
+                X
+            </a>
 
-        <section class="content-box" style="text-align: center; border-top: 4px solid #d4af37;">
-            <h2>Support the Developer</h2>
-            <p style="margin-bottom: 1.5rem; font-size: 1.1rem;">Support me to make more software solutions for you by helping me financially.</p>
-            <a href="support.html" class="btn" style="background-color: #d4af37; color: #000; padding: 0.8rem 2rem;">Support me</a>
-        </section>
+            <a href="https://instagram.com/anupjana777?igshid=MzNlNGNkZWQ4Mg=="
+               target="_blank"
+               rel="noopener noreferrer">
+                Instagram
+            </a>
 
-        <section class="content-box">
-            <h2>Feedback & Support</h2>
-            <p class="thank-you-msg">Thank you for using my software. Kindly share your feedback below.</p>
-            
-            <form action="https://formsubmit.co/anupjana88888@gmail.com" method="POST" class="feedback-form" id="feedbackForm">
-                
-                <input type="hidden" name="_subject" value="New Software Feedback Submission">
-                <input type="hidden" name="_captcha" value="false">
-                <input type="hidden" name="_next" value="https://anupjana777.github.io/softwares/thankyou.html">
-                
-                <div class="form-group">
-                    <label for="name">Name</label>
-                    <input type="text" id="name" name="name" placeholder="Enter your full name" required>
-                </div>
-                
-                <div class="form-group">
-                    <label for="email">Email ID</label>
-                    <input type="email" id="email" name="email" placeholder="Enter your email address" required>
-                </div>
-                
-                <div class="form-group">
-                    <label for="feedback">Feedback</label>
-                    <textarea id="feedback" name="feedback" rows="5" placeholder="Share your thoughts, issues, or suggestions..." required></textarea>
-                </div>
-                
-                <button type="submit" class="btn" style="align-self: flex-start; padding: 0.8rem 2rem;">Submit Feedback</button>
-            </form>
-        </section>
-    </main>
-
-    <footer>
-        <p>&copy; <span id="year"></span> Anup Kumar Jana. All rights reserved.</p>
-        <p style="margin-top: 0.5rem; font-size: 0.8rem;">Contact: anupjana88888@gmail.com</p>
-        
-        <div style="margin-top: 1.5rem;">
-            <p style="font-size: 0.85rem; margin-bottom: 0.3rem; opacity: 0.9;">Total Page Views</p>
-             <a href='http://besucherzaehler.co'>Besucher-Counter</a> <script type='text/javascript' src='https://www.freevisitorcounters.com/auth.php?id=3fdb987f14aa54709805ab364de2bd3462e2b9ea'></script>
-            <script type="text/javascript" src="https://www.freevisitorcounters.com/en/home/counter/1556781/t/13"></script>
         </div>
-    </footer>
 
-    <script src="main.js"></script>
-    <!--Start of Tawk.to Script-->
-<script type="text/javascript">
-var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
-(function(){
-var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
-s1.async=true;
-s1.src='https://embed.tawk.to/6a1027ba9b0e8e1c2f8c22e2/1jp7hmcj1';
-s1.charset='UTF-8';
-s1.setAttribute('crossorigin','*');
-s0.parentNode.insertBefore(s1,s0);
-})();
-</script>
-<!--End of Tawk.to Script-->
+    </div>
+
+    <figure class="hero-photo">
+
+        <img src="ProA.jpeg"
+             alt="Anup Kumar Jana"
+             fetchpriority="high">
+
+        <figcaption>
+
+            PhD Research Scholar
+
+            <span>IIT (ISM) Dhanbad</span>
+
+        </figcaption>
+
+    </figure>
+
+</section>
+
+
+<!-- ==============================================
+                      ABOUT SECTION
+=============================================== -->
+
+<section id="about" class="section">
+
+    <div class="section-heading">
+
+        <p class="eyebrow">01 / PROFILE</p>
+
+        <h2>About Me</h2>
+
+    </div>
+
+    <div class="about-layout">
+
+        <img class="about-photo"
+             src="Anup-Professional.jpg"
+             alt="Anup Kumar Jana Professional Portrait"
+             loading="lazy">
+
+        <div>
+
+            <p>
+                I am currently pursuing a PhD in Mechanical Engineering
+                at the Indian Institute of Technology (ISM) Dhanbad,
+                under the supervision of Prof. Amit Rai Dixit.
+                My research focuses on manufacturing engineering,
+                particularly additive manufacturing and advanced
+                machining, with an emphasis on multifunctional
+                polymer composites.
+            </p>
+
+            <p>
+                Previously, I served as an Assistant Professor and
+                IQAC Coordinator at Kalinga University, Raipur,
+                and Vignan Institute of Technology &amp; Science,
+                Hyderabad.
+            </p>
+
+            <p>
+                I am passionate about teaching, research and
+                technological development. I have also served as
+                the IEEE Kalinga University Student Branch Counsellor
+                and Vice Chair for Website Development of the
+                IEEE Madhya Pradesh Section.
+            </p>
+
+            <div class="profile-facts">
+
+                <div>
+                    <span>Location</span>
+                    <strong>Dhanbad, India</strong>
+                </div>
+
+                <div>
+                    <span>Email</span>
+                    <a href="mailto:anupjana777@gmail.com">
+                        anupjana777@gmail.com
+                    </a>
+                </div>
+
+            </div>
+
+            <div class="actions">
+
+                <a class="button secondary"
+                   href="https://anupjana777.github.io/CV/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Detailed Academic CV ↗
+                </a>
+
+                <a class="button secondary"
+                   href="https://people.iitism.ac.in/~amitraidixit/student"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Research Group ↗
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ==============================================
+                    EDUCATION SECTION
+=============================================== -->
+
+<section id="education" class="section">
+
+    <div class="section-heading">
+
+        <p class="eyebrow">02 / ACADEMIC JOURNEY</p>
+
+        <h2>Educational Background</h2>
+
+    </div>
+
+    <div class="education-grid">
+
+
+        <!-- PhD -->
+
+        <article class="education-card">
+
+            <img src="IIT Dhanbad.jpg"
+                 alt="Indian Institute of Technology (ISM) Dhanbad"
+                 loading="lazy">
+
+            <div>
+
+                <h3>Doctor of Philosophy (PhD)</h3>
+
+                <p>
+                    Indian Institute of Technology (ISM) Dhanbad
+                </p>
+
+                <p class="meta">
+                    2024 to Present | CGPA: 9.57/10
+                </p>
+
+            </div>
+
+        </article>
+
+
+        <!-- M.Tech -->
+
+        <article class="education-card">
+
+            <img src="nit-warangal.jpg"
+                 alt="National Institute of Technology, Warangal"
+                 loading="lazy">
+
+            <div>
+
+                <h3>Master of Technology</h3>
+
+                <p>
+                    National Institute of Technology, Warangal | NITW
+                </p>
+
+                <p class="meta">
+                    2012–2014 | 1st Class | CGPA: 7.93/10
+                </p>
+
+            </div>
+
+        </article>
+
+
+        <!-- B.Tech -->
+
+        <article class="education-card">
+
+            <img src="college-1.jpeg"
+                 alt="MIT Bishnupur"
+                 loading="lazy">
+
+            <div>
+
+                <h3>
+                    Bachelor of Technology in Production Engineering
+                </h3>
+
+                <p>
+                    West Bengal University of Technology | MIT Bishnupur
+                </p>
+
+                <p class="meta">
+                    2008–2012 | 1st Class | CGPA: 7.66/10
+                </p>
+
+            </div>
+
+        </article>
+
+
+        <!-- Schooling -->
+
+        <article class="education-card">
+
+            <img src="school.jpg"
+                 alt="Tamluk Hamilton High School"
+                 loading="lazy">
+
+            <div>
+
+                <h3>HS Science | Schooling</h3>
+
+                <p>
+                    Tamluk Hamilton High School | WBCHSE
+                </p>
+
+                <p class="meta">
+                    2006 | 1st Class
+                </p>
+
+            </div>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- ==============================================
+                PROFESSIONAL EXPERIENCE
+=============================================== -->
+
+<section id="experience" class="section">
+
+    <div class="section-heading">
+
+        <p class="eyebrow">03 / PROFESSIONAL JOURNEY</p>
+
+        <h2>Professional Experience</h2>
+
+    </div>
+
+    <p class="section-intro">
+        Academic appointments, research, institutional leadership
+        and professional service.
+    </p>
+
+    <div class="timeline">
+
+
+        <!-- IIT (ISM) Dhanbad -->
+
+        <article class="timeline-entry">
+
+            <span class="timeline-date">
+                July 2024 – Present
+            </span>
+
+            <div class="timeline-card">
+
+                <h3>Research Scholar</h3>
+
+                <p class="institution">
+
+                    <a href="https://iitism.ac.in/"
+                       target="_blank"
+                       rel="noopener noreferrer">
+
+                        IIT (ISM) Dhanbad
+
+                    </a>
+
+                </p>
+
+                <p>
+                    PhD in Mechanical Engineering with research
+                    focused on additive manufacturing and
+                    multifunctional photopolymer composites.
+                </p>
+
+            </div>
+
+        </article>
+
+
+        <!-- IEEE -->
+
+        <article class="timeline-entry">
+
+            <span class="timeline-date">
+                August 2022 – July 2024
+            </span>
+
+            <div class="timeline-card">
+
+                <h3>
+                    IEEE KU SB Counsellor &amp;
+                    Vice Chair (Web Development)
+                </h3>
+
+                <p class="institution">
+
+                    <a href="https://ieeemp.org"
+                       target="_blank"
+                       rel="noopener noreferrer">
+
+                        IEEE Madhya Pradesh Section
+
+                    </a>
+
+                </p>
+
+                <p>
+                    Student branch leadership, professional activities,
+                    event coordination and website development.
+                </p>
+
+            </div>
+
+        </article>
+
+
+        <!-- Web Development -->
+
+        <article class="timeline-entry">
+
+            <span class="timeline-date">
+                January 2022 – Present
+            </span>
+
+            <div class="timeline-card">
+
+                <h3>Web Developer</h3>
+
+                <p class="institution">
+                    Self-employed
+                </p>
+
+                <p>
+                    Website development.
+                </p>
+
+            </div>
+
+        </article>
+
+
+        <!-- Kalinga University -->
+
+        <article class="timeline-entry">
+
+            <span class="timeline-date">
+                August 2022 – Former role
+            </span>
+
+            <div class="timeline-card">
+
+                <h3>
+                    Assistant Professor &amp; IQAC Coordinator
+                </h3>
+
+                <p class="institution">
+
+                    <a href="https://kalingauniversity.ac.in"
+                       target="_blank"
+                       rel="noopener noreferrer">
+
+                        Kalinga University, Raipur
+
+                    </a>
+
+                </p>
+
+                <p>
+                    Teaching and institutional quality assurance.
+                </p>
+
+            </div>
+
+        </article>
+
+
+        <!-- Vignan Institute -->
+
+        <article class="timeline-entry">
+
+            <span class="timeline-date">
+                August 2017 – August 2022
+            </span>
+
+            <div class="timeline-card">
+
+                <h3>
+                    Assistant Professor &amp; IQAC Coordinator
+                </h3>
+
+                <p class="institution">
+
+                    <a href="https://vignanits.ac.in"
+                       target="_blank"
+                       rel="noopener noreferrer">
+
+                        Vignan Institute of Technology &amp; Science
+
+                    </a>
+
+                </p>
+
+                <p>
+                    Teaching and institutional quality assurance.
+                </p>
+
+            </div>
+
+        </article>
+
+
+        <!-- Bharat Institute -->
+
+        <article class="timeline-entry">
+
+            <span class="timeline-date">
+                August 2014 – April 2017
+            </span>
+
+            <div class="timeline-card">
+
+                <h3>Assistant Professor</h3>
+
+                <p class="institution">
+
+                    <a href="https://biet.ac.in"
+                       target="_blank"
+                       rel="noopener noreferrer">
+
+                        Bharat Institute of Engineering &amp; Technology
+
+                    </a>
+
+                </p>
+
+                <p>
+                    Mechanical Engineering teaching.
+                </p>
+
+            </div>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- ==============================================
+           RESPONSIBILITIES & WORK ACTIVITIES
+=============================================== -->
+
+<section id="work" class="section">
+
+    <div class="section-heading">
+
+        <p class="eyebrow">04 / CONTRIBUTIONS</p>
+
+        <h2>Responsibilities &amp; Professional Activities</h2>
+
+    </div>
+
+    <p class="section-intro">
+        Institutional initiatives, professional responsibilities,
+        conferences, workshops, outreach programmes,
+        consultancy and professional funding.
+    </p>
+
+
+    <!-- Activity Filter Buttons -->
+
+    <div class="filters" aria-label="Filter activities">
+
+        <button type="button"
+                data-filter="All"
+                aria-pressed="true">
+            All (22)
+        </button>
+
+        <button type="button"
+                data-filter="Leadership &amp; administration"
+                aria-pressed="false">
+            Leadership
+        </button>
+
+        <button type="button"
+                data-filter="Conferences &amp; outreach"
+                aria-pressed="false">
+            Conferences &amp; Outreach
+        </button>
+
+        <button type="button"
+                data-filter="Consultancy &amp; funding"
+                aria-pressed="false">
+            Consultancy &amp; Funding
+        </button>
+
+    </div>
+
+
+    <div class="activity-grid">
+
+
+        <!-- Activity 01 -->
+
+        <article class="activity"
+                 data-category="Leadership &amp; administration">
+
+            <span class="activity-number">01</span>
+
+            <div>
+
+                <p class="meta">
+                    Leadership &amp; Administration
+                </p>
+
+                <h3>
+                    Vice Chair, Web Management, IEEE MP Section
+                </h3>
+
+                <p>
+                    Served as Vice Chair, Website Management,
+                    IEEE Madhya Pradesh Section.
+                </p>
+
+                <a class="text-link"
+                   href="https://ieeemp.org/exe-com.html"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    View Details ↗
+                </a>
+
+            </div>
+
+        </article>
+
+
+        <!-- Activity 02 -->
+
+        <article class="activity"
+                 data-category="Leadership &amp; administration">
+
+            <span class="activity-number">02</span>
+
+            <div>
+
+                <p class="meta">
+                    Leadership &amp; Administration
+                </p>
+
+                <h3>
+                    Development of IEEE MP Section Website
+                </h3>
+
+                <p>
+                    Developed and maintained the
+                    IEEE Madhya Pradesh Section website.
+                </p>
+
+                <a class="text-link"
+                   href="https://ieeemp.org"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    View Website ↗
+                </a>
+
+            </div>
+
+        </article>
+
+
+        <!-- Activity 03 -->
+
+        <article class="activity"
+                 data-category="Conferences &amp; outreach">
+
+            <span class="activity-number">03</span>
+
+            <div>
+
+                <p class="meta">
+                    Conferences &amp; Outreach
+                </p>
+
+                <h3>
+                    ICRAME 2020 – Coordinator
+                </h3>
+
+                <p>
+                    Coordinated the International Conference on
+                    Recent Advancement of Mechanical Engineering
+                    at Vignan Institute of Technology &amp; Science,
+                    Hyderabad.
+                </p>
+
+                <a class="text-link"
+                   href="https://iopscience.iop.org/article/10.1088/1757-899X/1057/1/011001"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    View Conference ↗
+                </a>
+
+            </div>
+
+        </article>
+
+
+        <!-- Activity 04 -->
+
+        <article class="activity"
+                 data-category="Conferences &amp; outreach">
+
+            <span class="activity-number">04</span>
+
+            <div>
+
+                <p class="meta">
+                    Conferences &amp; Outreach
+                </p>
+
+                <h3>IEEE WConf</h3>
+
+                <p>
+                    Coordinated WConf 2023.
+                </p>
+
+                <a class="text-link"
+                   href="https://wconf.in"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    View Conference ↗
+                </a>
+
+            </div>
+
+        </article>
+
+
+        <!-- Activity 05 -->
+
+        <article class="activity"
+                 data-category="Conferences &amp; outreach">
+
+            <span class="activity-number">05</span>
+
+            <div>
+
+                <p class="meta">
+                    Conferences &amp; Outreach
+                </p>
+
+                <h3>IEEE WIE ILS 2023, Raipur</h3>
+
+                <p>
+                    Served as Organizer and Volunteer for
+                    IEEE WIE ILS 2023, Raipur.
+                </p>
+
+                <a class="text-link"
+                   href="https://attend.ieee.org/wieils-raipur-2023/home-1/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    View Event ↗
+                </a>
+
+            </div>
+
+        </article>
+
+
+        <!-- Activity 06 -->
+
+        <article class="activity"
+                 data-category="Conferences &amp; outreach">
+
+            <span class="activity-number">06</span>
+
+            <div>
+
+                <p class="meta">
+                    Conferences &amp; Outreach
+                </p>
+
+                <h3>
+                    IEEE WIE AG Mentor-Mentee Event
+                </h3>
+
+                <p>
+                    Organized the event “How to Make IEEE WIE AG
+                    Self-Sustainable” under the R10 WIE
+                    Championship Initiative.
+                </p>
+
+                <a class="text-link"
+                   href="https://events.vtools.ieee.org/m/389497"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    View Event ↗
+                </a>
+
+            </div>
+
+        </article>
+
+
+        <!-- Activity 07 -->
+
+        <article class="activity"
+                 data-category="Conferences &amp; outreach">
+
+            <span class="activity-number">07</span>
+
+            <div>
+
+                <p class="meta">
+                    Conferences &amp; Outreach
+                </p>
+
+                <h3>
+                    IEEE WIE AG Mentor-Mentee Event
+                </h3>
+
+                <p>
+                    Organized “Benefits of IEEE WIE AG Membership”
+                    under the R10 WIE Championship Initiative.
+                </p>
+
+                <a class="text-link"
+                   href="https://events.vtools.ieee.org/m/389494"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    View Event ↗
+                </a>
+
+            </div>
+
+        </article>
+
+
+        <!-- Activity 08 -->
+
+        <article class="activity"
+                 data-category="Conferences &amp; outreach">
+
+            <span class="activity-number">08</span>
+
+            <div>
+
+                <p class="meta">
+                    Conferences &amp; Outreach
+                </p>
+
+                <h3>Smart Garbage Monitoring System</h3>
+
+                <p>
+                    Served as an Execution Member for the
+                    Smart Garbage Monitoring System initiative.
+                </p>
+
+                <a class="text-link"
+                   href="https://events.vtools.ieee.org/m/377454"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    View Details ↗
+                </a>
+
+            </div>
+
+        </article>
+
+
+        <!-- Activity 09 -->
+
+        <article class="activity"
+                 data-category="Conferences &amp; outreach">
+
+            <span class="activity-number">09</span>
+
+            <div>
+
+                <p class="meta">
+                    Conferences &amp; Outreach
+                </p>
+
+                <h3>Smart Garbage Monitoring System Training</h3>
+
+                <p>
+                    Facilitator for training on the Smart Garbage
+                    Monitoring System for government school students.
+                </p>
+
+                <a class="text-link"
+                   href="https://events.vtools.ieee.org/m/377579"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    View Details ↗
+                </a>
+
+            </div>
+
+        </article>
+
+
+        <!-- Activity 10 -->
+
+        <article class="activity"
+                 data-category="Conferences &amp; outreach">
+
+            <span class="activity-number">10</span>
+
+            <div>
+
+                <p class="meta">
+                    Conferences &amp; Outreach
+                </p>
+
+                <h3>Three-Day Summer Camp on Best Out of Waste</h3>
+
+                <p>
+                    Served as Facilitator for the three-day summer
+                    camp on Best Out of Waste.
+                </p>
+
+                <a class="text-link"
+                   href="https://events.vtools.ieee.org/m/360544"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    View Details ↗
+                </a>
+
+            </div>
+
+        </article>
+
+
+        <!-- Activity 11 -->
+
+        <article class="activity"
+                 data-category="Conferences &amp; outreach">
+
+            <span class="activity-number">11</span>
+
+            <div>
+
+                <p class="meta">
+                    Conferences &amp; Outreach
+                </p>
+
+                <h3>One-Week Hands-on Training on Robotics</h3>
+
+                <p>
+                    Served as Trainer for the one-week
+                    hands-on robotics training programme.
+                </p>
+
+                <a class="text-link"
+                   href="https://events.vtools.ieee.org/m/354764"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    View Details ↗
+                </a>
+
+            </div>
+
+        </article>
+
+
+        <!-- Activity 12 -->
+
+        <article class="activity"
+                 data-category="Conferences &amp; outreach">
+
+            <span class="activity-number">12</span>
+
+            <div>
+
+                <p class="meta">
+                    Conferences &amp; Outreach
+                </p>
+
+                <h3>Two-Day Workshop on Aeromodelling</h3>
+
+                <p>
+                    Served as Trainer for a two-day aeromodelling
+                    workshop for girl students from government schools.
+                </p>
+
+                <a class="text-link"
+                   href="https://events.vtools.ieee.org/m/352911"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    View Details ↗
+                </a>
+
+            </div>
+
+        </article>
+
+
+        <!-- Activity 13 -->
+
+        <article class="activity"
+                 data-category="Conferences &amp; outreach">
+
+            <span class="activity-number">13</span>
+
+            <div>
+
+                <p class="meta">
+                    Conferences &amp; Outreach
+                </p>
+
+                <h3>8th IEEE WIECON-ECE 2022</h3>
+
+                <p>
+                    Attended and presented a research paper at the
+                    conference held on 30–31 December 2022.
+                </p>
+
+                <a class="text-link"
+                   href="https://events.vtools.ieee.org/m/327733"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    View Conference ↗
+                </a>
+
+            </div>
+
+        </article>
+
+
+        <!-- Activity 14 -->
+
+        <article class="activity"
+                 data-category="Conferences &amp; outreach">
+
+            <span class="activity-number">14</span>
+
+            <div>
+
+                <p class="meta">
+                    Conferences &amp; Outreach
+                </p>
+
+                <h3>Webinar on Aerospace and Satellite</h3>
+
+                <p>
+                    Organized a webinar on Aerospace and Satellite.
+                </p>
+
+                <a class="text-link"
+                   href="https://events.vtools.ieee.org/m/338187"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    View Event ↗
+                </a>
+
+            </div>
+
+        </article>
+
+
+        <!-- Activity 15 -->
+
+        <article class="activity"
+                 data-category="Leadership &amp; administration">
+
+            <span class="activity-number">15</span>
+
+            <div>
+
+                <p class="meta">
+                    Leadership &amp; Administration
+                </p>
+
+                <h3>Website Development and Maintenance – CGCOST</h3>
+
+                <p>
+                    Website updation and maintenance for CGCOST,
+                    Government of Chhattisgarh.
+                </p>
+
+                <a class="text-link"
+                   href="https://cgcost.nic.in/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    View Website ↗
+                </a>
+
+            </div>
+
+        </article>
+
+
+        <!-- Activity 16 -->
+
+        <article class="activity"
+                 data-category="Consultancy &amp; funding">
+
+            <span class="activity-number">16</span>
+
+            <div>
+
+                <p class="meta">
+                    Consultancy &amp; Funding
+                </p>
+
+                <h3>Drone Robotics Laboratory</h3>
+
+                <p>
+                    Received consultancy worth Rs. 8.74 Lakhs
+                    from TechnoViz Automations for setting up
+                    a Drone Robotics Laboratory.
+                </p>
+
+                <a class="text-link"
+                   href="https://technovizautomation.com/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    View Details ↗
+                </a>
+
+            </div>
+
+        </article>
+
+
+        <!-- Activity 17 -->
+
+        <article class="activity"
+                 data-category="Consultancy &amp; funding">
+
+            <span class="activity-number">17</span>
+
+            <div>
+
+                <p class="meta">
+                    Consultancy &amp; Funding
+                </p>
+
+                <h3>IEEE SPAx Funding</h3>
+
+                <p>
+                    Received IEEE SPAx Funding of USD 250.
+                </p>
+
+            </div>
+
+        </article>
+
+
+        <!-- Activity 18 -->
+
+        <article class="activity"
+                 data-category="Consultancy &amp; funding">
+
+            <span class="activity-number">18</span>
+
+            <div>
+
+                <p class="meta">
+                    Consultancy &amp; Funding
+                </p>
+
+                <h3>MGA Student Operating Funds</h3>
+
+                <p>
+                    Received MGA Student Operating Funds from IEEE
+                    as the Branch Counsellor of the IEEE
+                    Kalinga University Student Branch.
+                </p>
+
+            </div>
+
+        </article>
+
+
+        <!-- Activity 19 -->
+
+        <article class="activity"
+                 data-category="Consultancy &amp; funding">
+
+            <span class="activity-number">19</span>
+
+            <div>
+
+                <p class="meta">
+                    Consultancy &amp; Funding
+                </p>
+
+                <h3>AESS Student Chapter Rebate</h3>
+
+                <p>
+                    Received AESS Student Chapter Rebate
+                    amounting to USD 180.
+                </p>
+
+            </div>
+
+        </article>
+
+
+        <!-- Activity 20 -->
+
+        <article class="activity"
+                 data-category="Consultancy &amp; funding">
+
+            <span class="activity-number">20</span>
+
+            <div>
+
+                <p class="meta">
+                    Consultancy &amp; Funding
+                </p>
+
+                <h3>NBA Consultancy – Lingaraj Appa Engineering College</h3>
+
+                <p>
+                    Received NBA consultancy worth Rs. 3.5 Lakhs
+                    for Lingaraj Appa Engineering College, Bidar.
+                </p>
+
+                <a class="text-link"
+                   href="https://www.lingaraj-appaec.in/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    View Institution ↗
+                </a>
+
+            </div>
+
+        </article>
+
+
+        <!-- Activity 21 -->
+
+        <article class="activity"
+                 data-category="Consultancy &amp; funding">
+
+            <span class="activity-number">21</span>
+
+            <div>
+
+                <p class="meta">
+                    Consultancy &amp; Funding
+                </p>
+
+                <h3>NBA Consultancy – Sharn Basva University</h3>
+
+                <p>
+                    Received NBA consultancy worth Rs. 3.5 Lakhs
+                    for Sharn Basva University, Kalburgi.
+                </p>
+
+                <a class="text-link"
+                   href="http://www.sharnbasvauniversity.edu.in/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    View Institution ↗
+                </a>
+
+            </div>
+
+        </article>
+
+
+        <!-- Activity 22 -->
+
+        <article class="activity"
+                 data-category="Leadership &amp; administration">
+
+            <span class="activity-number">22</span>
+
+            <div>
+
+                <p class="meta">
+                    Leadership &amp; Administration
+                </p>
+
+                <h3>Certificate of Appreciation – IIC, MoE</h3>
+
+                <p>
+                    Received a Certificate of Appreciation as the
+                    Innovation Activity Coordinator at
+                    Kalinga University.
+                </p>
+
+            </div>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- ==============================================
+                    RESEARCH AREAS
+=============================================== -->
+
+<section id="research" class="section">
+
+    <div class="section-heading">
+
+        <p class="eyebrow">05 / RESEARCH</p>
+
+        <h2>Research Areas</h2>
+
+    </div>
+
+    <span class="anchor-alias" id="RA"></span>
+
+
+    <!-- Doctoral Research -->
+
+    <div class="research-focus">
+
+        <p class="eyebrow">
+            DOCTORAL RESEARCH
+        </p>
+
+        <h3>
+            Fabrication and Characterization of Photopolymer
+            Composites Using Vat Photopolymerization Additive
+            Manufacturing Process for Multifunctional Applications
+        </h3>
+
+        <p>
+            Developing and characterizing photopolymer composites
+            for engineering and microwave applications,
+            with an emphasis on printability and
+            process–structure–property relationships.
+        </p>
+
+    </div>
+
+
+    <div class="research-grid">
+
+
+        <!-- Research Area 01 -->
+
+        <article class="research-card">
+
+            <span class="index">01</span>
+
+            <h3>Additive Manufacturing</h3>
+
+            <p>
+                Vat photopolymerization (VPP),
+                Digital Light Processing (DLP),
+                Masked Stereolithography (mSLA),
+                material extrusion, printability and
+                process–structure–property relationships.
+            </p>
+
+        </article>
+
+
+        <!-- Research Area 02 -->
+
+        <article class="research-card">
+
+            <span class="index">02</span>
+
+            <h3>Multifunctional Polymer Composites</h3>
+
+            <p>
+                Nanofiller-modified photopolymers,
+                carbon fibre reinforcement,
+                spatially tailored composite architectures
+                and multifunctional materials.
+            </p>
+
+        </article>
+
+
+        <!-- Research Area 03 -->
+
+        <article class="research-card">
+
+            <span class="index">03</span>
+
+            <h3>Material Characterization</h3>
+
+            <p>
+                Mechanical, viscoelastic, thermomechanical
+                and electromagnetic characterization,
+                dielectric properties and microwave applications.
+            </p>
+
+        </article>
+
+
+        <!-- Research Area 04 -->
+
+        <article class="research-card">
+
+            <span class="index">04</span>
+
+            <h3>Advanced Machining</h3>
+
+            <p>
+                Electrical discharge machining (EDM)
+                and other non-conventional machining processes.
+            </p>
+
+        </article>
+
+
+        <!-- Research Area 05 -->
+
+        <article class="research-card">
+
+            <span class="index">05</span>
+
+            <h3>Optimization &amp; Data-Driven Engineering</h3>
+
+            <p>
+                Design of experiments,
+                multi-criteria decision-making,
+                process optimization and machine learning
+                for engineering applications.
+            </p>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- ==============================================
+                  SOFTWARE & TOOLS
+=============================================== -->
+
+<section id="software" class="section">
+
+    <div class="section-heading">
+
+        <p class="eyebrow">06 / COMPUTATIONAL RESOURCES</p>
+
+        <h2>Software &amp; Tools</h2>
+
+    </div>
+
+    <span class="anchor-alias" id="ST"></span>
+
+    <div class="tool-grid">
+
+
+        <!-- Simulation and CAD -->
+
+        <article class="tool-card">
+
+            <h3>Simulation &amp; CAD</h3>
+
+            <div class="chips">
+
+                <span>COMSOL Multiphysics</span>
+                <span>ANSYS</span>
+                <span>SolidWorks</span>
+
+            </div>
+
+        </article>
+
+
+        <!-- Programming -->
+
+        <article class="tool-card">
+
+            <h3>Programming &amp; Numerical Analysis</h3>
+
+            <div class="chips">
+
+                <span>MATLAB</span>
+                <span>Python</span>
+
+            </div>
+
+        </article>
+
+
+        <!-- Statistics -->
+
+        <article class="tool-card">
+
+            <h3>Statistics &amp; Experimental Design</h3>
+
+            <div class="chips">
+
+                <span>Minitab</span>
+                <span>Design Expert</span>
+
+            </div>
+
+        </article>
+
+
+        <!-- Scientific Analysis -->
+
+        <article class="tool-card">
+
+            <h3>Data Analysis &amp; Scientific Communication</h3>
+
+            <div class="chips">
+
+                <span>OriginPro</span>
+                <span>ImageJ</span>
+                <span>LaTeX</span>
+
+            </div>
+
+        </article>
+
+    </div>
+
+
+    <!-- Dedicated Software Website -->
+
+    <div class="portal">
+
+        <img src="https://anupjana777.github.io/softwares/logo2.png"
+             alt="Anup Jana Software Logo"
+             loading="lazy">
+
+        <div>
+
+            <h3>
+                Research Software Developed by Anup Jana
+            </h3>
+
+            <p>
+                Optimization / MCDM, electromagnetic and VNA analysis,
+                design of experiments and additive manufacturing tools.
+            </p>
+
+        </div>
+
+        <a class="button primary"
+           href="https://anupjana777.github.io/softwares/"
+           target="_blank"
+           rel="noopener noreferrer">
+
+            Explore Software ↗
+
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- ==============================================
+                PUBLICATIONS & PATENTS
+=============================================== -->
+
+<section id="publications" class="section">
+
+    <div class="section-heading">
+
+        <p class="eyebrow">07 / RESEARCH OUTPUT</p>
+
+        <h2>Publications &amp; Patents</h2>
+
+    </div>
+
+    <div class="output-grid">
+
+
+        <!-- Research Publications -->
+
+        <article class="output-card">
+
+            <h3>Research Publications</h3>
+
+            <p>
+                Explore selected research publications,
+                including peer-reviewed journal articles
+                and conference proceedings, with DOI links
+                and access to the complete researcher profile.
+            </p>
+
+            <a href="publications.html"
+               class="text-link">
+
+                Browse Publications →
+
+            </a>
+
+        </article>
+
+
+        <!-- Patents -->
+
+        <article class="output-card">
+
+            <h3>Intellectual Property</h3>
+
+            <p>
+                Published Indian Patent Application
+            </p>
+
+            <p>
+                Application No.: 202321028905
+            </p>
+
+            <p>
+                Publication Date: 1 September 2023
+            </p>
+
+            <a href="publications.html#patents"
+               class="text-link">
+
+                View Patent Record →
+
+            </a>
+
+        </article>
+
+    </div>
+
+
+    <!-- Research Profiles -->
+
+    <div class="actions">
+
+        <a class="button secondary"
+           href="https://scholar.google.co.in/citations?hl=en&amp;user=iKEWjHwAAAAJ"
+           target="_blank"
+           rel="noopener noreferrer">
+
+            Google Scholar ↗
+
+        </a>
+
+        <a class="button secondary"
+           href="https://www.scopus.com/authid/detail.uri?authorId=58629597000"
+           target="_blank"
+           rel="noopener noreferrer">
+
+            Scopus ↗
+
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- ==============================================
+                    CONTACT SECTION
+=============================================== -->
+
+<section id="contact" class="section">
+
+    <div class="section-heading">
+
+        <p class="eyebrow">08 / CONNECT</p>
+
+        <h2>Get in Touch</h2>
+
+    </div>
+
+    <div class="contact-grid">
+
+
+        <!-- Contact Information -->
+
+        <div>
+
+            <img class="contact-photo"
+                 src="contact1.png"
+                 alt="Contact Illustration"
+                 loading="lazy">
+
+            <h3>
+                Research Collaboration &amp; Academic Enquiries
+            </h3>
+
+            <p>
+                Department of Mechanical Engineering
+            </p>
+
+            <p>
+                Indian Institute of Technology (ISM) Dhanbad
+            </p>
+
+            <p>
+                Dhanbad, India
+            </p>
+
+            <p>
+
+                <a href="mailto:anupjana777@gmail.com">
+                    anupjana777@gmail.com
+                </a>
+
+            </p>
+
+            <p>
+
+                <a href="mailto:anupjana777@ieee.org">
+                    anupjana777@ieee.org
+                </a>
+
+            </p>
+
+            <p>
+
+                <a href="tel:+918918769145">
+                    +91 89187 69145
+                </a>
+
+            </p>
+
+            <p>
+
+                <a href="https://wa.me/8106740347"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    WhatsApp ↗
+
+                </a>
+
+                &nbsp; · &nbsp;
+
+                <a href="https://www.linkedin.com/in/anup-kumar-jana-8856ab6a/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    LinkedIn ↗
+
+                </a>
+
+            </p>
+
+        </div>
+
+
+        <!-- Contact Form -->
+
+        <form id="contact-form" class="contact-form">
+
+            <label for="name">
+                Name
+            </label>
+
+            <input id="name"
+                   name="name"
+                   type="text"
+                   placeholder="Enter your full name"
+                   autocomplete="name"
+                   required>
+
+
+            <label for="email">
+                Email Address
+            </label>
+
+            <input id="email"
+                   name="email"
+                   type="email"
+                   placeholder="Enter your email address"
+                   autocomplete="email"
+                   required>
+
+
+            <label for="phone">
+                Phone Number (Optional)
+            </label>
+
+            <input id="phone"
+                   name="phone"
+                   type="tel"
+                   placeholder="Enter your phone number"
+                   autocomplete="tel">
+
+
+            <label for="message">
+                Message
+            </label>
+
+            <textarea id="message"
+                      name="message"
+                      rows="5"
+                      placeholder="Write your message here..."
+                      required></textarea>
+
+
+            <button class="button primary"
+                    type="submit">
+
+                Open Email Draft
+
+            </button>
+
+            <p class="small"
+               id="form-note"
+               role="status">
+
+                Opens your email application with the completed
+                message. Nothing is sent automatically.
+
+            </p>
+
+            <noscript>
+
+                <p>
+                    Please use the email address shown to contact me.
+                </p>
+
+            </noscript>
+
+        </form>
+
+    </div>
+
+</section>
+
+</main>
+
+
+<!-- ==============================================
+                         FOOTER
+=============================================== -->
+
+<footer class="site-footer">
+
+    <div class="footer-inner">
+
+
+        <!-- Copyright Information -->
+
+        <div>
+
+            <strong>Anup Kumar Jana</strong>
+
+            <p>
+                Mechanical Engineering · IIT (ISM) Dhanbad
+            </p>
+
+            <p>
+                Designed by Anup Jana ·
+                &copy; <span id="year">2026</span>
+            </p>
+
+            <p>
+                All Rights Reserved.
+            </p>
+
+        </div>
+
+
+        <!-- Footer Links -->
+
+        <div class="footer-links">
+
+            <a href="mailto:anupjana777@gmail.com">
+                Email
+            </a>
+
+            <a href="https://scholar.google.co.in/citations?hl=en&amp;user=iKEWjHwAAAAJ"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                Google Scholar
+
+            </a>
+
+            <a href="https://www.scopus.com/authid/detail.uri?authorId=58629597000"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                Scopus
+
+            </a>
+
+            <a href="https://anupjana777.github.io/softwares/"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                Software Portal
+
+            </a>
+
+            <a href="index.html#home">
+                Portfolio
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <!-- Existing Website Visitor Counter -->
+
+    <div class="counter">
+
+        <span>Total Website Visitors</span>
+
+        <div id="sfcm1y4wswrfrkxbj7njkq2rrubgqadbnla"></div>
+
+        <script src="https://counter7.optistats.ovh/private/counter.js?c=m1y4wswrfrkxbj7njkq2rrubgqadbnla&amp;down=async"
+                async>
+        </script>
+
+        <noscript>
+
+            <a href="https://www.freecounterstat.com">
+
+                <img src="https://counter7.optistats.ovh/private/freecounterstat.php?c=m1y4wswrfrkxbj7njkq2rrubgqadbnla"
+                     alt="Website Visitor Counter">
+
+            </a>
+
+        </noscript>
+
+    </div>
+
+</footer>
+
+
+<!-- Back to Top -->
+
+<a class="back-top"
+   href="#main"
+   aria-label="Back to Top">
+
+    ↑
+
+</a>
+
 </body>
+
 </html>
